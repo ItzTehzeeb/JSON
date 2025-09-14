@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <p id="result"></p>
+</body>
+<script>
+    //myDisplayer
+    function myDisplayer(some) {
+        document.getElementById("result").innerHTML = some;
+    }
+
+    //function
+    function myCalc(num1, num2, callMeBackBro) {
+        let sum = num1 + num2;
+        callMeBackBro(sum);
+    }
+
+    //The result
+    myCalc(20, 25, myDisplayer);
+</script>
+
+</html>

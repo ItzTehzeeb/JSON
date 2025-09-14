@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h5>If you can't keep promises regarding my JS, then get out!</h5>
+    <p id="result"></p>
+</body>
+<script>
+    function myDisplayer(some) {
+        document.getElementById("result").innerHTML = some;
+    }
+
+    function sum(a, b) {
+        var sum = a + b;
+        myDisplayer(sum);
+    }
+
+    //Let's make some promises to break!
+    let myPromise = new Promise(function (myResolve, myReject) {
+        let x = 3; //try any value other than 0 to break promise!
+
+        if (x == 0) {
+            myResolve("OK") //if x is 0
+        }
+        else {
+            myReject("Error is ") //if x ain't 0
+        }
+    }
+    );
+    myPromise.then(
+        function (value) { sum(6, 7); }, //owh yeah we can proceed
+        function (error) { sum(error); } //you're a no-go
+    )
+</script>
+
+</html>

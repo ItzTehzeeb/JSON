@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h4>Stop coming back!!!</h4>
+    <h1 id="result"></h1>
+</body>
+<script>
+    async function subtract(a, b) {
+        let response = await b - a;
+        display(response);
+    }
+
+    function display(some) {
+        document.getElementById("result").innerHTML = some;
+    }
+    subtract(4, 1);
+</script>
+
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h3>It's just a text to waste a few seconds of your life!</h3>
+    <p id="result"></p>
+    <p id="res2"></p>
+    <p id="res3"></p>
+</body>
+<script>
+    var userdata = { name: "Khalid", age: "16", grade: 10 };
+    console.log(userdata)
+    var myJSON = JSON.stringify(userdata); //JS object converted to JSON
+    console.log(myJSON)
+    var dataShow = JSON.parse(myJSON); //JSON string parsed
+    document.getElementById("result").innerHTML = "Your name is " + dataShow.name + "<br>";
+    document.getElementById("res2").innerHTML = "You are " + dataShow.age + "old. <br>";
+    document.getElementById("res3").innerHTML = "You study in Grade " + dataShow.grade + "<br>";
+</script>
+
+</html>
